@@ -9,6 +9,14 @@ When work touches a definition, theorem, or proof, check the corresponding mathe
 
 When creating, revising, or reviewing the TeX or blueprint explanations, read and apply [self-contained-tex-writing](../self-contained-tex-writing/SKILL.md). That skill owns the completeness of the mathematical exposition; this workflow owns the correspondence and verification of the Lean/TeX pair.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 実装 | Lean の形式化と Blueprint を対応させる |
+| 文書の作成・改訂 | Lean の形式化に対応する Blueprint を作成・改訂する |
+| レビュー | Lean の形式化と Blueprint の対応をレビューする |
+
 ## Understand the project
 
 1. Select the repository and checkout, then read applicable repository and directory-local guidance, including `AGENTS.md` and linked skills. After a branch, worktree, or revision change, refresh affected guidance and references.
